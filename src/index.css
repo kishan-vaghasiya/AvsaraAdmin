@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #FBF9F2;
+  color: #182619;
+  font-family: "Manrope", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #F9A825;
+  color: #17431A;
+}
+
+/* thin custom scrollbar for a considered feel */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CDE5CE;
+  border-radius: 20px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A8D2AA;
+}
+
+.font-display {
+  font-family: "Baloo 2", sans-serif;
+}
+
+/* leaf-pattern texture used as a subtle background watermark */
+.leaf-texture {
+  background-image: radial-gradient(circle at 20% 20%, rgba(129, 199, 132, 0.18) 0, transparent 45%),
+    radial-gradient(circle at 85% 10%, rgba(249, 168, 37, 0.14) 0, transparent 40%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
